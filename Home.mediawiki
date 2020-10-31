@@ -1,1 +1,6 @@
-Welcome to the bookmarks wiki!
+Topics
+
+PostgreSQL
+
+MVCC internals
+* https://brandur.org/postgres-atomicity
