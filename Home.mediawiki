@@ -2,5 +2,5 @@ Topics
 
 PostgreSQL
 
-MVCC internals
+MVCC internals and improvments
 * https://brandur.org/postgres-atomicity
