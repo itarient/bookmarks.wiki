@@ -4,3 +4,4 @@ PostgreSQL
 
 MVCC internals and improvments
 * https://brandur.org/postgres-atomicity
+* https://techcommunity.microsoft.com/t5/azure-database-for-postgresql/improving-postgres-connection-scalability-snapshots/ba-p/1806462
